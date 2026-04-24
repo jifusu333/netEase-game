@@ -227,7 +227,7 @@ $(function(){
 	];
 
 	//搜索功能
-	$('#searchBtn').click(function(){
+	$(document).on('click', '#searchBtn', function(){
 		var keyword = $('#searchInput').val().trim();
 		if(keyword){
 			var results = gamesDatabase.filter(function(game){
@@ -237,7 +237,7 @@ $(function(){
 		}
 	});
 
-	$('#searchInput').keypress(function(e){
+	$(document).on('keypress', '#searchInput', function(e){
 		if(e.which == 13){
 			$('#searchBtn').click();
 		}
@@ -259,11 +259,11 @@ $(function(){
 		$('#searchModal').addClass('active');
 	}
 
-	$('.search-close').click(function(){
+	$(document).on('click', '.search-close', function(){
 		$('#searchModal').removeClass('active');
 	});
 
-	$('#searchModal').click(function(e){
+	$(document).on('click', '#searchModal', function(e){
 		if(e.target === this){
 			$(this).removeClass('active');
 		}
@@ -313,11 +313,11 @@ $(function(){
 	initUserStatus();
 
 	//登录
-	$('#loginBtn').click(function(){
+	$(document).on('click', '#loginBtn', function(){
 		$('#loginModal').addClass('active');
 	});
 
-	$('#loginForm').submit(function(e){
+	$(document).on('submit', '#loginForm', function(e){
 		e.preventDefault();
 		var username = $('#loginUsername').val().trim();
 		var password = $('#loginPassword').val().trim();
@@ -334,22 +334,22 @@ $(function(){
 		}
 	});
 
-	$('.login-close').click(function(){
+	$(document).on('click', '.login-close', function(){
 		$('#loginModal').removeClass('active');
 	});
 
-	$('#loginModal').click(function(e){
+	$(document).on('click', '#loginModal', function(e){
 		if(e.target === this){
 			$(this).removeClass('active');
 		}
 	});
 
 	//注册
-	$('#registerBtn').click(function(){
+	$(document).on('click', '#registerBtn', function(){
 		$('#registerModal').addClass('active');
 	});
 
-	$('#registerForm').submit(function(e){
+	$(document).on('submit', '#registerForm', function(e){
 		e.preventDefault();
 		var username = $('#regUsername').val().trim();
 		var password = $('#regPassword').val().trim();
@@ -374,23 +374,23 @@ $(function(){
 		alert('注册成功！');
 	});
 
-	$('.register-close').click(function(){
+	$(document).on('click', '.register-close', function(){
 		$('#registerModal').removeClass('active');
 	});
 
-	$('#registerModal').click(function(e){
+	$(document).on('click', '#registerModal', function(e){
 		if(e.target === this){
 			$(this).removeClass('active');
 		}
 	});
 
 	//退出
-	$('#logoutBtn').click(function(){
+	$(document).on('click', '#logoutBtn', function(){
 		localStorage.removeItem('currentUser');
 		initUserStatus();
 	});
 
-	$('#myFavoritesBtn').click(function(){
+	$(document).on('click', '#myFavoritesBtn', function(){
 		updateFavoritesList();
 		$('#favoritesModal').addClass('active');
 	});
@@ -456,11 +456,11 @@ $(function(){
 		updateFavoritesList();
 	});
 
-	$('.favorites-close').click(function(){
+	$(document).on('click', '.favorites-close', function(){
 		$('#favoritesModal').removeClass('active');
 	});
 
-	$('#favoritesModal').click(function(e){
+	$(document).on('click', '#favoritesModal', function(e){
 		if(e.target === this){
 			$(this).removeClass('active');
 		}
@@ -554,11 +554,11 @@ $(function(){
 		$('#serviceChat').scrollTop($('#serviceChat')[0].scrollHeight);
 	});
 
-	$('.service-close').click(function(){
+	$(document).on('click', '.service-close', function(){
 		$('#serviceModal').removeClass('active');
 	});
 
-	$('#serviceModal').click(function(e){
+	$(document).on('click', '#serviceModal', function(e){
 		if(e.target === this){
 			$(this).removeClass('active');
 		}

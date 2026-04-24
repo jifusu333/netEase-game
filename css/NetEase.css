@@ -6,6 +6,11 @@
 .NEhUserArea a:hover{color: #C80E2F;}
 .NEhUserArea span{color: #666;margin: 0 5px;}
 .NEhUserArea .NEhUserInfo span{color: #666;}
+.NEhUser{display: block;}
+.NEhUserInfo{display: none;}
+.NEhUserInfo.active{display: block;}
+.NEhUserInfo a{color: #666;text-decoration: none;margin-left: 10px;}
+.NEhUserInfo a:hover{color: #C80E2F;}
 .NEhLogo{display: inline-block;width: 177px;height: 58px;background-image: url(../img/logo.png);position: absolute;margin: 19.5px 0;left: 150px;}
 .NEhNav{width: 60%;margin: auto;position: relative;left: 20px;}
 .NEhNav li{float: left;line-height: 100px;}
