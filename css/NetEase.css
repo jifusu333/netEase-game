@@ -1,7 +1,12 @@
 /*NetEaseHead*/
 #neHead{width: 100%;height: 100px;background: #fff;min-width: 1260px;opacity: 0.8;position: absolute;z-index: 9999;}
 .NEhContent{width: 1260px;margin: auto;position: relative;}
-.NEhLogo{display: inline-block;width: 177px;height: 58px;background-image: url(../img/logo.png);position: absolute;margin: 19.5px 0;}
+.NEhUserArea{position: absolute;left: 0;top: 35px;font-size: 14px;z-index: 10000;}
+.NEhUserArea a{color: #666;text-decoration: none;}
+.NEhUserArea a:hover{color: #C80E2F;}
+.NEhUserArea span{color: #666;margin: 0 5px;}
+.NEhUserArea .NEhUserInfo span{color: #666;}
+.NEhLogo{display: inline-block;width: 177px;height: 58px;background-image: url(../img/logo.png);position: absolute;margin: 19.5px 0;left: 150px;}
 .NEhNav{width: 60%;margin: auto;position: relative;left: 20px;}
 .NEhNav li{float: left;line-height: 100px;}
 .NEhNav li a{display: inline-block;line-height: 95px;position: relative;transition: all 0.3s;font-size: 1rem;}
@@ -240,22 +245,11 @@
 .neServeC1 a:hover span{color: #fff;}
 .con-wrap6-other a:hover{color: #C80E2F;}
 /*搜索功能*/
-.NEhSearch{position: absolute;right: 140px;top: 40px;width: 200px;height: 36px;display: none;}
-.NEhSearch input{width: 160px;height: 36px;padding: 0 10px;border: 1px solid #ccc;float: left;}
-.NEhSearch button{width: 40px;height: 36px;background: #C80E2F;border: none;cursor: pointer;float: left;}
+.NEhSearch{position: absolute;right: 150px;top: 32px;width: 200px;height: 36px;display: block;}
+.NEhSearch input{width: 160px;height: 36px;padding: 0 10px;border: 1px solid #ccc;float: left;border-radius: 2px 0 0 2px;}
+.NEhSearch button{width: 40px;height: 36px;background: #C80E2F;border: none;cursor: pointer;float: left;border-radius: 0 2px 2px 0;}
 .NEhSearch button i{display: inline-block;width: 20px;height: 20px;background: url(../img/topBar.png) -12px -68px;margin: 8px 10px;}
-.NEhSearch.active{display: block;}
-.NEhUser{position: absolute;right: 150px;top: 35px;font-size: 14px;display: none;}
-.NEhUser a{color: #fff;text-decoration: none;}
-.NEhUser span{color: #fff;margin: 0 5px;}
-.NEhUser.active{display: block;}
-.NEhUserInfo{position: absolute;right: 150px;top: 35px;font-size: 14px;display: none;}
-.NEhUserInfo span{color: #fff;}
-.NEhUserInfo a{color: #fff;text-decoration: none;margin-left: 10px;}
-.NEhUserInfo a:hover{color: #C80E2F;}
-.NEhUserInfo.active{display: block;}
 .NEhBtn:hover .NEhSearch{display: block;}
-.NEhBtn:hover .NEhUser{display: none;}
 
 /*搜索结果弹窗*/
 .search-modal{display: none;position: fixed;z-index: 10000;left: 0;top: 0;width: 100%;height: 100%;background: rgba(0,0,0,0.5);}
