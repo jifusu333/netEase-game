@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 	<head>
 		<meta charset="utf-8">
@@ -28,7 +28,21 @@
 				</ul>
 				<div class="NEhBtn">
 					<i></i>
-					<!--NEhHide-->
+					<div class="NEhSearch">
+						<input type="text" id="searchInput" placeholder="搜索游戏..." />
+						<button id="searchBtn"><i></i></button>
+					</div>
+					<div class="NEhUser" id="NEhUser">
+						<a href="javascript:;" id="loginBtn">登录</a>
+						<span>/</span>
+						<a href="javascript:;" id="registerBtn">注册</a>
+					</div>
+					<div class="NEhUserInfo" id="NEhUserInfo" style="display:none;">
+						<span id="userName"></span>
+						<a href="javascript:;" id="logoutBtn">退出</a>
+						<a href="javascript:;" id="myFavoritesBtn">我的收藏</a>
+					</div>
+				</div>
 					<div class="NEhHide" id="NEhide">
 						<div class="NEhTit">
 							<p>游戏列表</p>
@@ -932,6 +946,71 @@
 					</span>
 				</div>
 				<p>《网络文化经营许可证》粤网文[2014]0636-236号</p>
+			</div>
+		</div>
+	<!-- Back to Top Button -->
+		<a href="javascript:;" id="backToTop" title="回到顶部"></a>
+		
+		<!-- Search Results Modal -->
+		<div id="searchModal" class="search-modal">
+			<div class="search-modal-content">
+				<span class="search-close">&times;</span>
+				<div id="searchResults"></div>
+			</div>
+		</div>
+		
+		<!-- Login Modal -->
+		<div id="loginModal" class="login-modal">
+			<div class="login-modal-content">
+				<span class="login-close">&times;</span>
+				<h2>登录</h2>
+				<form id="loginForm">
+					<input type="text" id="loginUsername" placeholder="用户名" required />
+					<input type="password" id="loginPassword" placeholder="密码" required />
+					<button type="submit">登录</button>
+				</form>
+			</div>
+		</div>
+		
+		<!-- Register Modal -->
+		<div id="registerModal" class="register-modal">
+			<div class="register-modal-content">
+				<span class="register-close">&times;</span>
+				<h2>注册</h2>
+				<form id="registerForm">
+					<input type="text" id="regUsername" placeholder="用户名" required />
+					<input type="password" id="regPassword" placeholder="密码" required />
+					<input type="password" id="regPasswordConfirm" placeholder="确认密码" required />
+					<button type="submit">注册</button>
+				</form>
+			</div>
+		</div>
+		
+		<!-- Favorites Modal -->
+		<div id="favoritesModal" class="favorites-modal">
+			<div class="favorites-modal-content">
+				<span class="favorites-close">&times;</span>
+				<h2>我的收藏</h2>
+				<div id="favoritesList"></div>
+			</div>
+		</div>
+		
+		<!-- Customer Service Modal -->
+		<div id="serviceModal" class="service-modal">
+			<div class="service-modal-content">
+				<span class="service-close">&times;</span>
+				<h2>客服中心</h2>
+				<div class="service-chat" id="serviceChat">
+					<div class="service-messages" id="serviceMessages">
+						<div class="service-message service-welcome">
+							<p>您好，欢迎来到网易游戏客服中心！请问有什么可以帮您？</p>
+						</div>
+					</div>
+				</div>
+				<form id="serviceForm">
+					<textarea id="serviceInput" placeholder="请输入您的问题..." required></textarea>
+					<button type="submit">发送</button>
+				</form>
 			</div>
 		</div>
 	</body>
