@@ -239,6 +239,101 @@
 .neServeC1 a:hover{background: #C80E2F;}
 .neServeC1 a:hover span{color: #fff;}
 .con-wrap6-other a:hover{color: #C80E2F;}
+/*搜索功能*/
+.NEhSearch{position: absolute;right: 140px;top: 40px;width: 200px;height: 36px;display: none;}
+.NEhSearch input{width: 160px;height: 36px;padding: 0 10px;border: 1px solid #ccc;float: left;}
+.NEhSearch button{width: 40px;height: 36px;background: #C80E2F;border: none;cursor: pointer;float: left;}
+.NEhSearch button i{display: inline-block;width: 20px;height: 20px;background: url(../img/topBar.png) -12px -68px;margin: 8px 10px;}
+.NEhSearch.active{display: block;}
+.NEhUser{position: absolute;right: 150px;top: 35px;font-size: 14px;display: none;}
+.NEhUser a{color: #fff;text-decoration: none;}
+.NEhUser span{color: #fff;margin: 0 5px;}
+.NEhUser.active{display: block;}
+.NEhUserInfo{position: absolute;right: 150px;top: 35px;font-size: 14px;display: none;}
+.NEhUserInfo span{color: #fff;}
+.NEhUserInfo a{color: #fff;text-decoration: none;margin-left: 10px;}
+.NEhUserInfo a:hover{color: #C80E2F;}
+.NEhUserInfo.active{display: block;}
+.NEhBtn:hover .NEhSearch{display: block;}
+.NEhBtn:hover .NEhUser{display: none;}
+
+/*搜索结果弹窗*/
+.search-modal{display: none;position: fixed;z-index: 10000;left: 0;top: 0;width: 100%;height: 100%;background: rgba(0,0,0,0.5);}
+.search-modal.active{display: block;}
+.search-modal-content{background: #fff;width: 500px;max-height: 400px;margin: 100px auto;padding: 20px;border-radius: 5px;position: relative;}
+.search-close{position: absolute;right: 15px;top: 10px;font-size: 30px;cursor: pointer;}
+.search-result-item{padding: 15px;border-bottom: 1px solid #eee;cursor: pointer;transition: background 0.3s;}
+.search-result-item:hover{background: #f5f5f5;}
+.search-result-item h3{font-size: 16px;color: #333;margin-bottom: 5px;}
+.search-result-item p{font-size: 12px;color: #999;}
+.search-no-result{padding: 40px;text-align: center;color: #C80E2F;font-size: 16px;}
+
+/*登录注册弹窗*/
+.login-modal,.register-modal{display: none;position: fixed;z-index: 10000;left: 0;top: 0;width: 100%;height: 100%;background: rgba(0,0,0,0.5);}
+.login-modal.active,.register-modal.active{display: block;}
+.login-modal-content,.register-modal-content{background: #fff;width: 400px;margin: 100px auto;padding: 30px;border-radius: 5px;position: relative;}
+.login-close,.register-close{position: absolute;right: 15px;top: 10px;font-size: 30px;cursor: pointer;}
+.login-modal-content h2,.register-modal-content h2{text-align: center;margin-bottom: 20px;color: #C80E2F;}
+#loginForm input,#registerForm input{width: 100%;height: 40px;margin-bottom: 15px;padding: 0 10px;border: 1px solid #ddd;border-radius: 3px;box-sizing: border-box;}
+#loginForm button,#registerForm button{width: 100%;height: 40px;background: #C80E2F;color: #fff;border: none;border-radius: 3px;cursor: pointer;font-size: 16px;}
+#loginForm button:hover,#registerForm button:hover{background: #a00d26;}
+
+/*收藏夹弹窗*/
+.favorites-modal{display: none;position: fixed;z-index: 10000;left: 0;top: 0;width: 100%;height: 100%;background: rgba(0,0,0,0.5);}
+.favorites-modal.active{display: block;}
+.favorites-modal-content{background: #fff;width: 600px;max-height: 500px;margin: 80px auto;padding: 20px;border-radius: 5px;position: relative;}
+.favorites-close{position: absolute;right: 15px;top: 10px;font-size: 30px;cursor: pointer;}
+.favorites-modal-content h2{text-align: center;margin-bottom: 20px;color: #C80E2F;}
+.favorite-item{padding: 15px;border-bottom: 1px solid #eee;display: flex;align-items: center;}
+.favorite-item img{width: 80px;height: 60px;object-fit: cover;margin-right: 15px;}
+.favorite-item div{flex: 1;}
+.favorite-item h3{font-size: 14px;color: #333;margin-bottom: 5px;}
+.favorite-item p{font-size: 12px;color: #999;}
+.favorite-item .remove-favorite{color: #C80E2F;cursor: pointer;margin-left: 10px;}
+.favorites-empty{padding: 40px;text-align: center;color: #999;font-size: 14px;}
+
+/*客服中心弹窗*/
+.service-modal{display: none;position: fixed;z-index: 10000;left: 0;top: 0;width: 100%;height: 100%;background: rgba(0,0,0,0.5);}
+.service-modal.active{display: block;}
+.service-modal-content{background: #fff;width: 500px;height: 450px;margin: 80px auto;padding: 20px;border-radius: 5px;position: relative;}
+.service-close{position: absolute;right: 15px;top: 10px;font-size: 30px;cursor: pointer;}
+.service-modal-content h2{text-align: center;margin-bottom: 15px;color: #C80E2F;}
+.service-chat{width: 100%;height: 280px;border: 1px solid #ddd;border-radius: 5px;overflow-y: auto;margin-bottom: 15px;}
+.service-messages{padding: 10px;}
+.service-message{margin-bottom: 10px;clear: both;}
+.service-message p{max-width: 70%;padding: 10px;border-radius: 5px;display: inline-block;}
+.service-welcome{text-align: center;}
+.service-welcome p{background: #f0f0f0;color: #666;}
+.service-user{text-align: right;}
+.service-user p{background: #C80E2F;color: #fff;float: right;}
+.service-reply{text-align: left;}
+.service-reply p{background: #f0f0f0;color: #333;float: left;}
+#serviceForm{display: flex;}
+#serviceInput{flex: 1;height: 60px;padding: 10px;border: 1px solid #ddd;border-radius: 5px;resize: none;}
+#serviceForm button{width: 80px;height: 60px;background: #C80E2F;color: #fff;border: none;border-radius: 5px;cursor: pointer;margin-left: 10px;}
+
+/*回到顶部按钮*/
+#backToTop{display: none;position: fixed;right: 20px;bottom: 100px;width: 50px;height: 50px;background: #C80E2F url(../img/topBar.png) -10px -100px;border-radius: 50%;cursor: pointer;z-index: 9999;transition: all 0.3s;}
+#backToTop:hover{background-color: #a00d26;transform: scale(1.1);}
+#backToTop.active{display: block;}
+
+/*点赞按钮样式*/
+.neHotIon.liked i{background-position: 0 30px !important;}
+.neHotIon.liked span{color: #DD1136 !important;}
+.neHotIon.favorited{color: #DD1136 !important;}
+.neHotIon.favorited i{background-position: 0 30px !important;}
+.favorite-icon{display: inline-block;width: 30px;height: 30px;background: url(../img/like_fe71b2c.png) 0 0;vertical-align: middle;margin-right: 10px;}
+.neHotIon.favorited .favorite-icon{background-position: 0 30px;}
+
+/*收藏夹按钮*/
+.favorites-btn{position: absolute;left: 10px;bottom: 5px;cursor: pointer;}
+.favorites-btn i{display: inline-block;width: 30px;height: 30px;background: url(../img/like_fe71b2c.png) 0 0;vertical-align: middle;margin-right: 5px;}
+.favorites-btn span{color: #9f9f9f;font-size: 12px;}
+
+/*客服入口*/
+.service-entrance{position: fixed;right: 20px;bottom: 170px;width: 50px;height: 50px;background: #2894e4 url(../img/wen.png) center center no-repeat;border-radius: 50%;cursor: pointer;z-index: 9998;transition: all 0.3s;}
+.service-entrance:hover{background-color: #1a78b8;transform: scale(1.1);}
+
 /*neFt*/
 #neFt{width: 100%;height: 125px;background: #272A2C;min-width: 1260px;}
 .neFooter{width: 59%;margin: auto;height: 70px;padding-top: 27px;min-width: 800px;}
