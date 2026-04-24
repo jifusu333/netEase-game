@@ -439,7 +439,9 @@ $(function(){
 		$('#favoritesList').html(html);
 	}
 
-	$('.favorites-btn').click(function(e){
+	$(document).on('click', '.favorites-btn', function(e){
+		// 防止页面跳转和事件冒泡
+		e.preventDefault();
 		e.stopPropagation();
 		updateFavoritesList();
 		$('#favoritesModal').addClass('active');
@@ -465,9 +467,11 @@ $(function(){
 	});
 
 	//点赞和收藏功能
-	$('.neHotIon').click(function(e){
+	$(document).on('click', '.neHotIon', function(e){
+		// 防止页面跳转和事件冒泡
 		e.preventDefault();
 		e.stopPropagation();
+		
 		var user = getCurrentUser();
 		if(!user){
 			alert('请先登录后再进行操作！');
@@ -480,8 +484,6 @@ $(function(){
 		var $img = $this.closest('.neHotA').find('img');
 		var gameImg = $img.attr('src');
 		var gameDesc = $h2.next('p').text().substring(0,30);
-		var $likeNum = $this.find('.likeNum');
-		var currentNum = parseInt($this.find('span').first().text());
 
 		if($this.hasClass('favorited')){
 			var favs = getFavorites();
@@ -498,9 +500,11 @@ $(function(){
 	});
 
 	//游戏视频点赞
-	$('.negeIMG .neHotIon').click(function(e){
+	$(document).on('click', '.negeIMG .neHotIon', function(e){
+		// 防止页面跳转和事件冒泡
 		e.preventDefault();
 		e.stopPropagation();
+		
 		var user = getCurrentUser();
 		if(!user){
 			alert('请先登录后再进行操作！');
